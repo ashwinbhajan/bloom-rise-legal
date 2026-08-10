@@ -7,6 +7,9 @@ You can delete your Bloom Rise account and associated data at any time.
 2. Go to **More → Settings → Data & Privacy → Delete account**.
 3. Confirm. Your account and synced data (logs, photos, chat history) are permanently deleted.
 
+## Delete individual data without deleting your account
+You can remove individual entries while keeping your Bloom Rise account. Open the relevant tracker or journal entry in the app, choose its delete option, and confirm. This removes that entry from your active account data. For help deleting a specific item, email **babybondai.app@gmail.com** from the address linked to your account.
+
 ## By email
 If you can no longer access the app, email **babybondai.app@gmail.com** from the address linked to your account with the subject "Delete my account". We will complete the deletion within 30 days and confirm by reply.
 
