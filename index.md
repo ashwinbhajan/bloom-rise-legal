@@ -2,7 +2,7 @@
 
 Bloom Rise is a pregnancy, fertility, and baby tracking app with AI guidance.
 
-**Contact:** ashwinbhajan11@gmail.com  
+**Contact:** babybondai.app@gmail.com<br>
 **Privacy policy:** [privacy](privacy)  
 **Delete your account:** [delete-account](delete-account)
 

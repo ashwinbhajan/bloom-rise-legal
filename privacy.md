@@ -34,6 +34,6 @@ Bloom Rise provides general information and tracking tools only and is not a sub
 The app is intended for adults (18+) managing their own family journey and is not directed at children.
 
 ## Contact
-Questions or requests: **ashwinbhajan11@gmail.com**
+Questions or requests: **babybondai.app@gmail.com**
 
 We may update this policy; material changes will be reflected on this page with a new "last updated" date.
