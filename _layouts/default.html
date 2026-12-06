@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF0EB" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#180B12" media="(prefers-color-scheme: dark)">
+  {% seo %}
+  <link rel="icon" type="image/png" href="{{ '/assets/icon.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/icon.png' | relative_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-1: #FFF0EB; --bg-2: #FFE4E6; --bg-3: #FFF8EC;
+      --card: #FFFFFF; --border: #F9C9D6;
+      --text: #261819; --muted: #6B5557;
+      --rose: #DB2777; --rose-strong: #B4235A; --coral: #E85D5D;
+      --shadow: 0 18px 40px rgba(180, 35, 90, 0.10);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-1: #180B12; --bg-2: #251421; --bg-3: #1A1D21;
+        --card: #251421; --border: #5C2744;
+        --text: #FFF7FB; --muted: #E2BFD1;
+        --rose: #F472B6; --rose-strong: #F9A8D4; --coral: #FF8A8A;
+        --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      }
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0; min-height: 100vh;
+      font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      color: var(--text); line-height: 1.7; font-size: 16px;
+      background: linear-gradient(160deg, var(--bg-1), var(--bg-2) 55%, var(--bg-3));
+      background-attachment: fixed;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+    header.brand { text-align: center; padding: 40px 0 20px; }
+    header.brand a { color: inherit; text-decoration: none; }
+    .brand img { width: 72px; height: 72px; border-radius: 20px; background: #FFFFFF;
+      box-shadow: var(--shadow); padding: 6px; }
+    .wordmark { display: block; margin-top: 12px; font-size: 32px; font-weight: 800;
+      letter-spacing: -0.5px; line-height: 1.1; }
+    .wordmark span { background: linear-gradient(90deg, var(--coral), var(--rose-strong));
+      -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .tagline { margin: 6px 0 0; color: var(--muted); font-size: 15px; font-weight: 500; }
+    nav.pages { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px 0 0; }
+    nav.pages a { font-size: 14px; font-weight: 600; text-decoration: none; color: var(--rose-strong);
+      padding: 8px 16px; border-radius: 999px; border: 1px solid var(--border);
+      background: color-mix(in srgb, var(--card) 70%, transparent); }
+    nav.pages a.active { background: var(--rose); border-color: var(--rose); color: #FFFFFF; }
+    @media (prefers-color-scheme: dark) { nav.pages a.active { color: #3B0820; } }
+    main.card { background: var(--card); border: 1px solid var(--border); border-radius: 24px;
+      box-shadow: var(--shadow); padding: 28px 24px; margin: 8px 0 24px; overflow-wrap: anywhere; }
+    @media (min-width: 640px) { main.card { padding: 40px 44px; } }
+    main h1 { font-size: 26px; line-height: 1.25; margin: 0 0 8px; font-weight: 800; }
+    main h2 { font-size: 19px; margin: 32px 0 8px; font-weight: 700; color: var(--rose-strong); }
+    main h3 { font-size: 16px; margin: 24px 0 6px; font-weight: 700; }
+    main p, main li { color: var(--text); }
+    main em { color: var(--muted); font-style: normal; font-size: 14px; }
+    main ul, main ol { padding-left: 22px; }
+    main li { margin: 4px 0; }
+    main a { color: var(--rose-strong); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    main strong { font-weight: 700; }
+    main table { width: 100%; border-collapse: collapse; font-size: 14px; display: block; overflow-x: auto; }
+    main th, main td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; }
+    main hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
+    footer.site { text-align: center; color: var(--muted); font-size: 13px; padding: 4px 0 40px; }
+    footer.site a { color: var(--rose-strong); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="brand">
+      <a href="{{ '/' | relative_url }}" aria-label="Bloom Rise home">
+        <img src="{{ '/assets/icon.png' | relative_url }}" alt="" width="72" height="72">
+        <span class="wordmark">Bloom <span>Rise</span></span>
+      </a>
+      <p class="tagline">Planning to Parenthood</p>
+      <nav class="pages" aria-label="Pages">
+        {% assign path = page.url | remove: '.html' %}
+        <a href="{{ '/' | relative_url }}"{% if path == '/' or path == '/index' %} class="active"{% endif %}>Support</a>
+        <a href="{{ '/privacy' | relative_url }}"{% if path == '/privacy' %} class="active"{% endif %}>Privacy Policy</a>
+        <a href="{{ '/delete-account' | relative_url }}"{% if path == '/delete-account' %} class="active"{% endif %}>Delete Account</a>
+      </nav>
+    </header>
+    <main class="card">
+      {{ content }}
+    </main>
+    <footer class="site">
+      &copy; {{ site.time | date: '%Y' }} Bloom Rise &middot; <a href="mailto:babybondai.app@gmail.com">Contact support</a>
+    </footer>
+  </div>
+</body>
+</html>

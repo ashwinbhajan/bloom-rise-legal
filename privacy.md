@@ -1,4 +1,4 @@
-# Bloom Rise — Privacy Policy
+# Privacy Policy
 
 _Last updated: 10 August 2026_
 

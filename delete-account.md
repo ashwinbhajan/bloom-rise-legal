@@ -1,4 +1,4 @@
-# Bloom Rise — Delete Your Account
+# Delete Your Account
 
 You can delete your Bloom Rise account and associated data at any time.
 
