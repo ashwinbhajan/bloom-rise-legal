@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: 10 August 2026_
+_Last updated: 24 December 2026_
 
 Bloom Rise ("the app", "we") helps you track fertility, pregnancy, and your baby's first years. This policy explains what we collect and how it is used.
 
@@ -35,6 +35,10 @@ We keep your account information and the data you choose to add to Bloom Rise wh
 - You can withdraw AI chat consent at any time: **More → Settings → Data & Privacy → AI chat privacy**.
 - You can delete your entire account and its data: see [Delete your account](delete-account).
 - You can disable notifications in system settings or in-app settings.
+
+## Purchases and refunds
+
+Apple and Google process all payments. We do not give refunds ourselves for subscriptions or message credits. Any refund request is decided by Apple or Google under their own policies, and nothing here limits rights you have by law.
 
 ## Medical disclaimer
 
